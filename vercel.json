@@ -1,0 +1,17 @@
+{
+  "buildCommand": "pnpm build",
+  "devCommand": "pnpm dev",
+  "installCommand": "pnpm install",
+  "framework": "expo",
+  "outputDirectory": "dist",
+  "env": [
+    {
+      "key": "NODE_ENV",
+      "value": "production"
+    },
+    {
+      "key": "EXPO_PUBLIC_API_URL",
+      "value": "https://tigrinho-platform.vercel.app"
+    }
+  ]
+}
